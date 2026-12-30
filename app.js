@@ -47,7 +47,7 @@ function demoBackend(){
 /* ---------- интерфейс ---------- */
 function loginView(msg, be){
   app.innerHTML=''; whoBox.innerHTML='';
-  const c=$('div','login'); const im=$('img'); im.src='img/spark.png'; c.appendChild(im);
+  const c=$('div','login'); const im=$('img'); im.src='spark.png'; c.appendChild(im);
   c.appendChild($('h1','','Чат GT5U Reborn')); c.appendChild($('p','muted','Общий чат и личные сообщения для игроков и разработчика. Вход через аккаунт Google.'));
   if(be){ const b=$('button','gbtn','Войти через Google'); b.onclick=()=>be.signIn().catch(e=>{ n.textContent='Не удалось войти: '+(e.code||e.message); n.style.display='block'; }); c.appendChild(b); }
   const n=$('div','notice',msg||''); n.style.display=msg?'block':'none'; c.appendChild(n);
