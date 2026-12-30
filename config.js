@@ -1,4 +1,3 @@
-// Настройки Firebase (проект gt5uchat).
 window.MSG_CONFIG = {
   firebase: {
     apiKey: "AIzaSyDM9gqrfXoNHqVHFeT1IZI107d5RS8hukU",
